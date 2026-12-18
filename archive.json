@@ -1,13 +1,21 @@
 {
-  "current": "2026-12-13",
+  "current": "2026-12-20",
   "issues": [
+    {
+      "id": "2026-12-20",
+      "label": "2026.12.20",
+      "date": "2026년 12월 20일",
+      "volume": "제73권 51호",
+      "json": "./bulletins/2026-12-20.json",
+      "url": "./index.html#home"
+    },
     {
       "id": "2026-12-13",
       "label": "2026.12.13",
       "date": "2026년 12월 13일",
       "volume": "제73권 50호",
       "json": "./bulletins/2026-12-13.json",
-      "url": "./index.html#home"
+      "url": "./archive.html?issue=2026-12-13#home"
     },
     {
       "id": "2026-12-06",
